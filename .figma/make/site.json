@@ -1,0 +1,11 @@
+{
+  "title": "AskMe",
+  "description": "This web application offers a seamless user experience for managing profiles, browsing products, and accessing personalized content across devices.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
